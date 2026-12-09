@@ -1,0 +1,100 @@
+[
+  {
+    "id": "q01",
+    "question": "生产环境 Canary 灰度发布先切多少流量？周五几点后禁止常规发布？",
+    "expected_doc_ids": ["engineering_handbook#1"],
+    "expected_keywords": ["5%", "15 分钟", "16:00"],
+    "answerable": true
+  },
+  {
+    "id": "q02",
+    "question": "在线 DDL 变更用什么工具？单表多少行需要分库分表？",
+    "expected_doc_ids": ["engineering_handbook#2"],
+    "expected_keywords": ["gh-ost", "2000 万行"],
+    "answerable": true
+  },
+  {
+    "id": "q03",
+    "question": "P0 级事故的 MTTA 和 MTTR 要求分别是多久？",
+    "expected_doc_ids": ["engineering_handbook#3"],
+    "expected_keywords": ["5 分钟", "30 分钟", "48 小时"],
+    "answerable": true
+  },
+  {
+    "id": "q04",
+    "question": "公司生产环境的密钥托管在哪里？多久轮换一次？",
+    "expected_doc_ids": ["security_policy#1"],
+    "expected_keywords": ["Vault", "90 天"],
+    "answerable": true
+  },
+  {
+    "id": "q05",
+    "question": "L4 级敏感数据落盘用什么加密算法？能直接发给公网大模型吗？",
+    "expected_doc_ids": ["security_policy#2"],
+    "expected_keywords": ["AES-256-GCM", "脱敏"],
+    "answerable": true
+  },
+  {
+    "id": "q06",
+    "question": "临时生产库只读权限最多能开多久？登录服务器需要什么认证？",
+    "expected_doc_ids": ["security_policy#3"],
+    "expected_keywords": ["4 小时", "MFA"],
+    "answerable": true
+  },
+  {
+    "id": "q07",
+    "question": "开放 API 免费版和企业版租户的 QPS 限流上限分别是多少？",
+    "expected_doc_ids": ["api_architecture#1"],
+    "expected_keywords": ["60 QPS", "1000 QPS", "429"],
+    "answerable": true
+  },
+  {
+    "id": "q08",
+    "question": "AI 网关主模型挂了会降级到什么模型？语义缓存相似度阈值是多少？",
+    "expected_doc_ids": ["api_architecture#2"],
+    "expected_keywords": ["Qwen-Plus", "0.95", "35%"],
+    "answerable": true
+  },
+  {
+    "id": "q09",
+    "question": "知识库混合检索 RRF 的平滑参数 k 设为多少？",
+    "expected_doc_ids": ["api_architecture#3"],
+    "expected_keywords": ["BM25", "k=60", "Reranker"],
+    "answerable": true
+  },
+  {
+    "id": "q10",
+    "question": "出差去上海住酒店最高报销多少钱一晚？每天餐补多少？",
+    "expected_doc_ids": ["hr_benefits#2"],
+    "expected_keywords": ["650", "120"],
+    "answerable": true
+  },
+  {
+    "id": "q11",
+    "question": "研发员工每年有多少技术学习津贴？",
+    "expected_doc_ids": ["hr_benefits#3"],
+    "expected_keywords": ["4000 元"],
+    "answerable": true
+  },
+  {
+    "id": "q12",
+    "question": "周五下午五点能随便发版上线吗？",
+    "expected_doc_ids": ["engineering_handbook#1"],
+    "expected_keywords": ["16:00", "禁止"],
+    "answerable": true
+  },
+  {
+    "id": "q13",
+    "question": "公司火星分部的食堂午饭提供龙虾吗？",
+    "expected_doc_ids": [],
+    "expected_keywords": ["未检索到"],
+    "answerable": false
+  },
+  {
+    "id": "q14",
+    "question": "员工购买私人游艇可以走公司报销吗？",
+    "expected_doc_ids": [],
+    "expected_keywords": ["未检索到"],
+    "answerable": false
+  }
+]
